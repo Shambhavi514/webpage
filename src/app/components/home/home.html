@@ -1,0 +1,15 @@
+<section class="hero">
+  <div class="hero-card">
+    <p class="eyebrow">Angular basics</p>
+    <h1>Responsive home page built with components</h1>
+    <p class="description">
+      This simple Angular app demonstrates component rendering, responsive styling, and a click event.
+    </p>
+
+    <button type="button" (click)="showMessage()">Show message</button>
+
+    @if (isMessageVisible) {
+      <p class="message">The message appeared after your click event.</p>
+    }
+  </div>
+</section>
